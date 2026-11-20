@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update the bundled .NET runtime to 10.0.15.
+
 - Aligned ZIP and SHA-256 output with the published executable under `artifacts/release/`.
 
 - Unified local and CI publish output at `artifacts/release/PlcScope.exe` and removed the separate launcher batch file.
